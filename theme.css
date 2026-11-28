@@ -1,0 +1,65 @@
+:root{
+  --bg:#edf4fa;
+  --surface:#f9fcff;
+  --surface-2:#dfebf6;
+  --text:#172b3d;
+  --muted:#465e70;
+  --line:rgba(39,72,113,.16);
+  --accent:#345696;
+  --accent-strong:#30518c;
+  --blue-deep:#223d70;
+  --soft-blue:#9ebbe0;
+  --hero-bg:#deebf6;
+  --hero-glow:rgba(107,146,196,.26);
+  --nav:rgba(222,235,246,.94);
+  --shadow:0 16px 42px rgba(31,61,99,.12);
+  --serif:Baskerville, "Times New Roman", serif;
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#131e2b;
+  --surface:#19293c;
+  --surface-2:#22354c;
+  --text:#edf4ff;
+  --muted:#b5c8dc;
+  --line:rgba(181,200,220,.22);
+  --accent:#adcafa;
+  --hero-bg:#19283c;
+  --hero-glow:rgba(58,91,139,.35);
+  --nav:rgba(25,40,60,.94);
+  --shadow:0 16px 42px rgba(4,12,25,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  transition:background .35s,color .35s;
+}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+button{font:inherit}
+img{display:block;max-width:100%}
+
+.container{width:min(1208px,calc(100% - 64px));margin:0 auto}
+.nav{
+  position:sticky;top:0;z-index:1000;
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  background:var(--nav)
+}
+.nav-inner{min-height:76px;display:flex;align-items:center;gap:24px}
+.brand{margin-right:auto;font:italic 600 1.3rem/1.2 var(--serif);white-space:nowrap}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(.65rem,2vw,2rem);font-size:.875rem}
+.nav-links a{color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:.24em}
+.nav-links .resume-link,.nav-links [aria-current="page"]{color:var(--accent);font-weight:650}
+.icon-btn{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer}
+.icon-btn:hover{background:var(--surface-2)}
+
+.nav-links [aria-current="page"]{text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:760px){
+  .container{width:calc(100% - 36px)}
+}
