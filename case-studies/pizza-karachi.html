@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Karachi Case Study · Suganya Arunkumar</title>
+  <meta name="description" content="Explore the Pizza Karachi web and mobile ordering design, from customer journeys and wireframes to the final interfaces." />
+  <link rel="stylesheet" href="../theme.css" />
+  <link rel="stylesheet" href="case-study.css" />
+  <link rel="stylesheet" href="showcase.css" />
+  <link rel="stylesheet" href="pizza-karachi.css" />
+  <script src="../theme.js"></script>
+  <script src="pizza-gallery.js" defer></script>
+  <link rel="stylesheet" href="../mobile-nav.css" />
+</head>
+<body>
+  <header class="case-header">
+    <div class="container pizza-header site-header-inner">
+      <a class="site-brand case-brand" href="../index.html">Suganya Arunkumar</a>
+      <a class="mobile-resume" href="../Suganya_Arunkumar_Resume.pdf" download>Resume</a>
+      <button class="site-menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-menu" aria-expanded="false">
+        <span class="site-menu-icon" aria-hidden="true"></span>
+      </button>
+      <div class="site-menu" id="site-menu">
+        <nav class="nav-links site-menu-links" aria-label="Main navigation">
+          <a class="mobile-menu-link" href="../index.html#work">Work</a>
+          <a class="case-link" href="index.html">All case studies</a>
+          <a class="mobile-menu-link" href="../index.html#process">Process</a>
+          <a class="mobile-menu-link" href="../index.html#experience">Experience</a>
+          <a class="mobile-menu-link" href="../index.html#skills">Skills</a>
+          <a class="mobile-menu-link" href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Dark mode" aria-pressed="false">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article aria-labelledby="project-title">
+      <header class="pizza-hero">
+        <img src="../images/header-banner.jpg" width="1920" height="1280" fetchpriority="high" alt="" />
+        <div class="container pizza-hero-copy">
+          <p class="pizza-label">Online food ordering · UX/UI design</p>
+          <h1 id="project-title">Pizza Karachi</h1>
+          <p>A web and mobile ordering experience for finding deals, building a pizza, and checking out with confidence.</p>
+        </div>
+      </header>
+
+      <!--<nav class="container pizza-contents" aria-label="On this page">
+        <a href="#overview">Overview</a>
+        <a href="#outcome">Design outcome</a>
+        <a href="#problem">The Problem</a>
+        <a href="#primary-research">Primary Research</a>
+        <a href="#journey-mapping">Journey mapping</a>
+        <a href="#wireframes">Wireframes</a>
+        <a href="#style-guide">Style guide</a>
+        <a href="#interfaces">Final interfaces</a>
+      </nav>-->
+
+      <section class="pizza-section" id="overview" aria-labelledby="overview-title">
+        <div class="container pizza-overview">
+          <div class="pizza-copy">
+            <p class="pizza-label">Project overview</p>
+            <h2 id="overview-title">From browsing the menu to placing an order</h2>
+            <p>Pizza Karachi needed an ordering experience that could serve customers browsing for dinner, comparing a family deal, or coming back for a familiar order. The design brings menus, offers, customisation, store locations and order history into one experience.</p>
+            <h3>The design challenge</h3>
+            <p>How can customers compare deals and personalise an order while keeping track of what they’ve chosen and what it costs?</p>
+          </div>
+          <dl class="pizza-facts">
+            <div><dt>Sector</dt><dd>Restaurant e-commerce</dd></div>
+            <div><dt>Platforms</dt><dd>Desktop web and mobile</dd></div>
+            <div><dt>Approach</dt><dd>Journey mapping, wireframing, and visual design</dd></div>
+            <div><dt>Goal</dt><dd>Connect menu discovery, pizza customisation, and checkout.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="pizza-section pizza-band" id="outcome" aria-labelledby="outcome-title">
+        <div class="container">
+          <div class="pizza-copy">
+            <p class="pizza-label">Design outcome</p>
+            <h2 id="outcome-title">One ordering journey, two interfaces</h2>
+            <p>The desktop design gives customers room to compare offers and configure a pizza alongside its order summary. On mobile, the menu, deals, orders, and account stay within reach through bottom navigation.</p>
+          </div>
+          <div class="project-mockup project-mockup-paired pizza-mockup">
+            <img class="project-desktop" src="../images/case-study-2.png" width="1024" height="602" loading="lazy" alt="Pizza Karachi’s ordering website on a laptop" />
+            <img class="project-phone" src="../images/case-study-2-1.png" width="375" height="760" loading="lazy" alt="Pizza Karachi’s mobile app with menu categories and featured products" />
+          </div>
+        </div>
+      </section>
+
+      <section class="pizza-section" id="problem" aria-labelledby="problem-title">
+        <div class="container">
+          <div class="pizza-copy">
+            <h2 id="problem-title">The Problem</h2>
+            <p>A quick repeat order and a pizza night with friends start with different needs. Both can get harder when menu choices, deals, customisation, and delivery information are difficult to find.</p>
+          </div>
+          <ul class="pizza-problem-grid">
+            <li>
+              <h3>Complicated ordering</h3>
+              <p>Customers who already know what they want need a quick way to order their favourites.</p>
+            </li>
+            <li>
+              <h3>Unclear offers</h3>
+              <p>Solo and group orders can be harder to plan when deals and combo details are difficult to compare.</p>
+            </li>
+            <li>
+              <h3>Hard-to-find menu additions</h3>
+              <p>Customers looking for new flavours need to spot the latest items while browsing the menu.</p>
+            </li>
+            <li>
+              <h3>Limited customisation</h3>
+              <p>Available sizes, crusts, and toppings should be clear before an item goes into the cart.</p>
+            </li>
+            <li>
+              <h3>Delivery uncertainty</h3>
+              <p>Customers want to know when their order will arrive, especially when they’re ordering for a group.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="pizza-section pizza-research" id="primary-research" aria-labelledby="research-title" style="background: #fff;">
+        <div class="container">
+          <div class="pizza-copy">
+            <h2 id="research-title">Primary Research</h2>
+            <p>The persona board illustrates two ordering patterns. Ali Khan wants to reorder favourites quickly, find a deal, and track delivery. Ayesha Siddiqui likes to try new flavours and compare offers for orders with friends and family.</p>
+          </div>
+          <figure class="pizza-figure">
+            <a href="../images/user-persona.jpg" aria-label="Open the full-size Pizza Karachi persona board">
+              <img src="../images/user-persona.jpg" width="1774" height="887" loading="lazy" alt="Persona profiles for Ali Khan, a repeat customer who values fast delivery, and Ayesha Siddiqui, a group-order customer who looks for new flavours and deals" />
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pizza-section pizza-band" id="journey-mapping" aria-labelledby="journey-title">
+        <div class="container">
+          <div class="pizza-copy">
+            <h2 id="journey-title">Journey mapping</h2>
+            <p>Two scenarios explore how customers find the restaurant and move from first contact to a menu, location, or ordering decision.</p>
+          </div>
+          <div class="pizza-gallery">
+            <figure class="pizza-figure">
+              <a href="../images/scenario-1.jpg" aria-label="Open the full-size website discovery journey">
+                <img src="../images/scenario-1.jpg" width="1916" height="821" loading="lazy" alt="Flowchart showing website discovery, navigation to the menu and offers, and options to reserve, order, or continue browsing" />
+              </a>
+            </figure>
+            <figure class="pizza-figure">
+              <a href="../images/scenario-2.jpg" aria-label="Open the full-size social media discovery journey">
+                <img src="../images/scenario-2.jpg" width="1916" height="821" loading="lazy" alt="Flowchart showing social media discovery, posts and offers, store details, and contact or website links" />
+              </a>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="pizza-section" id="wireframes" aria-labelledby="wireframes-title">
+        <div class="container">
+          <div class="pizza-copy">
+            <h2 id="wireframes-title">Low-fidelity wireframes</h2>
+            <p>The wireframes lay out the menu, product options, cart summary, store finder, and account pages before visual styling. The product and cart views show where customers can review selections before checkout.</p>
+          </div>
+          <figure class="pizza-figure">
+            <a href="../images/mobile-low-fidelity.jpg" aria-label="Open the full-size wireframe board">
+              <img src="../images/mobile-low-fidelity.jpg" width="1375" height="1144" loading="lazy" alt="Grayscale wireframes for the homepage, deals, menu, item customisation, cart, locations, orders, account, and gift cards" />
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pizza-section" id="style-guide" aria-labelledby="style-title">
+        <div class="container pizza-style">
+          <div class="pizza-copy">
+            <h2 id="style-title">Style guide</h2>
+            <p>The product palette uses blue for primary actions and yellow for offers and highlights. Outfit, a shared icon set, and consistent button states carry the same visual language across screens.</p>
+          </div>
+          <figure class="pizza-figure">
+            <a href="../images/color-chart.jpg" aria-label="Open the full-size Pizza Karachi style guide">
+              <img src="../images/color-chart.jpg" width="1440" height="1748" loading="lazy" alt="Pizza Karachi style guide showing colour palettes, Outfit typography, icons, and button states" />
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pizza-section pizza-band pizza-interfaces" id="interfaces" aria-labelledby="interfaces-title">
+        <div class="container">
+          <div class="pizza-copy">
+            <h2 id="interfaces-title">Final interfaces</h2>
+            <p>The finished designs show how the ordering flow adapts from a wide menu and product layout on desktop to focused screens for each step on mobile.</p>
+          </div>
+        </div>
+        <div class="pizza-gallery" style="margin-bottom: 50px;">
+          <div class="container">
+            <figure class="pizza-figure">
+              <a href="../images/desktop-view.jpg" aria-label="Open the full-size desktop design board">
+                <img src="../images/desktop-view.jpg" width="1672" height="941" loading="lazy" alt="Five desktop screens showing the homepage, combo deals, menu, pizza customisation, and order history" />
+              </a>
+            </figure>
+          </div>
+		  </div>
+          <section class="pizza-mobile-feature" aria-labelledby="mobile-feature-title">
+            <div class="container pizza-mobile-feature-inner">
+              <div class="pizza-mobile-feature-copy">
+                <h3 id="mobile-feature-title">Ordering on mobile</h3>
+                <p>The home screen brings search, menu categories, and current offers together so customers can start an order from one place.</p>
+                <dl>
+                  <dt>Search from the home screen</dt>
+                  <dd>Find a favourite pizza, a side, or a deal without browsing the entire menu.</dd>
+                  <dt>Browse by category</dt>
+                  <dd>Photo tiles give customers a quick way into signature pizzas, specials, drinks, and sides.</dd>
+                  <dt>Keep the cart within reach</dt>
+                  <dd>The bottom navigation gives customers a direct route to the cart while they browse.</dd>
+                </dl>
+              </div>
+              <figure class="pizza-figure">
+                <a href="../images/mob-interface.png" aria-label="Enlarge the Pizza Karachi mobile home screen">
+                  <img src="../images/mob-interface.png" width="1254" height="760" loading="lazy" alt="Pizza Karachi mobile home screen with a search field, featured offer, photo categories, and bottom navigation" />
+                </a>
+              </figure>
+            </div>
+          </section>
+          <div class="pizza-mobile-board">
+            <figure class="container pizza-figure">
+              <a href="../images/mobile-high-fidelity.png" aria-label="Open the full-size mobile design board" data-white-background>
+                <img src="../images/mobile-high-fidelity.png" width="1448" height="1086" loading="lazy" alt="Ten mobile screen mockups covering browsing, deals, pizza customisation, cart, locations, account, orders, and gift cards" />
+              </a>
+            </figure>
+          </div>
+       
+      </section>
+    </article>
+
+    
+  </main>
+
+  <footer class="showcase-footer">
+    <div class="container showcase-footer-inner">
+      <p class="showcase-footer-name">Suganya Arunkumar</p>
+      <p class="showcase-footer-role">Senior Web Designer · UI/UX · Front-End</p>
+      <a class="showcase-footer-email" href="mailto:s.suganya.it@gmail.com">s.suganya.it@gmail.com</a>
+      <p class="showcase-footer-location">Bengaluru, India</p>
+      <nav class="showcase-footer-links" aria-label="Portfolio links">
+        <a href="https://www.behance.net/suganyas" target="_blank" rel="noopener">Behance</a>
+        <a href="../Suganya_Arunkumar_Resume.pdf" download>Résumé</a>
+      </nav>
+    </div>
+  </footer>
+  <dialog class="pizza-lightbox" aria-label="Pizza Karachi design gallery">
+    <div class="pizza-lightbox-toolbar">
+      <button type="button" data-gallery-action="previous">Previous</button>
+      <span class="pizza-lightbox-status" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" data-gallery-action="next">Next</button>
+      <button type="button" data-gallery-action="zoom" aria-pressed="false">Actual size</button>
+      <button type="button" data-gallery-action="close" autofocus>Close</button>
+    </div>
+    <div class="pizza-lightbox-stage" role="region" aria-label="Design board" tabindex="0"></div>
+  </dialog>
+</body>
+</html>

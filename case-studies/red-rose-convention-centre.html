@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Rose Convention Centre Case Study · Suganya Arunkumar</title>
+  <meta name="description" content="Explore the Red Rose Convention Centre event management dashboard, including enquiries, contracts, scheduling, and reporting." />
+  <link rel="stylesheet" href="../theme.css" />
+  <link rel="stylesheet" href="case-study.css" />
+  <link rel="stylesheet" href="showcase.css" />
+  <link rel="stylesheet" href="red-rose.css" />
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../mobile-nav.css" />
+</head>
+<body>
+  <header class="case-header">
+    <div class="case-container site-header-inner">
+      <a class="site-brand case-brand" href="../index.html">Suganya Arunkumar</a>
+      <a class="mobile-resume" href="../Suganya_Arunkumar_Resume.pdf" download>Resume</a>
+      <button class="site-menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-menu" aria-expanded="false">
+        <span class="site-menu-icon" aria-hidden="true"></span>
+      </button>
+      <div class="site-menu" id="site-menu">
+        <nav class="nav-links site-menu-links" aria-label="Main navigation">
+          <a class="mobile-menu-link" href="../index.html#work">Work</a>
+          <a class="case-link" href="index.html">All case studies</a>
+          <a class="mobile-menu-link" href="../index.html#process">Process</a>
+          <a class="mobile-menu-link" href="../index.html#experience">Experience</a>
+          <a class="mobile-menu-link" href="../index.html#skills">Skills</a>
+          <a class="mobile-menu-link" href="../index.html#contact">Contact</a>
+        </nav>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Dark mode" aria-pressed="false">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article aria-labelledby="project-title">
+      <header class="rose-hero">
+        <img src="../images/red-rose-bg.jpg" width="1920" height="674" fetchpriority="high" alt="" />
+        <div class="container rose-hero-copy">
+          <p class="case-type">Events and hospitality</p>
+          <h1 id="project-title">Red Rose Convention Centre</h1>
+          <p>An event management dashboard for tracking venue enquiries, contracts, and upcoming events.</p>
+        </div>
+      </header>
+
+      <section class="rose-section" id="overview" aria-labelledby="overview-title" style="background: #FFF;">
+        <div class="container rose-overview">
+          <div class="rose-copy">
+            <p class="case-type">Project overview</p>
+            <h2 id="overview-title">From the first enquiry to event day</h2>
+            <p>A venue team needs to know what’s been quoted, which contracts are active, and what’s coming up on the calendar. The Red Rose dashboard brings that information together with sales reporting and accounts receivable.</p>
+          </div>
+          <dl class="rose-facts">
+            <div><dt>Sector</dt><dd>Convention and event venue</dd></div>
+            <div><dt>Platform</dt><dd>Web dashboard</dd></div>
+            <div><dt>Audience</dt><dd>Venue sales staff, coordinators, and managers</dd></div>
+            <div><dt>Scope</dt><dd>Enquiries, contracts, event scheduling, and reporting</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="rose-section rose-tint" id="problem" aria-labelledby="problem-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="problem-title">The problem</h2>
+            <p>A venue can be preparing for confirmed events while sales staff are still following up on new enquiries. The design challenge was to make it easy to see which bookings need attention and switch between planning and reporting.</p>
+          </div>
+          <div class="rose-grid">
+            <section class="rose-card">
+              <h3>Track enquiries and contracts</h3>
+              <p>Staff need to see which enquiries are still open and which bookings have an active contract.</p>
+            </section>
+            <section class="rose-card">
+              <h3>Plan upcoming events</h3>
+              <p>Coordinators need a calendar view for event dates and a clear route to the relevant customer and contract records.</p>
+            </section>
+            <section class="rose-card">
+              <h3>Review sales and receivables</h3>
+              <p>Managers need to review sales for a specific period and see which balances are outstanding.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="rose-section" id="primary-research" aria-labelledby="research-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="research-title">Primary Research</h2>
+            <p>The research surfaced three perspectives on booking a venue. A family host wants to compare packages and prices. A corporate organiser needs to coordinate schedules, contracts, and approvals. A wedding planner wants to keep bookings, menu selections, and consultations in one place.</p>
+          </div>
+          <a class="rose-diagram-link rose-persona-board" href="../images/red-rose-persona.png" aria-label="Open the full-size Red Rose persona board">
+            <img src="../images/red-rose-persona.png" width="1983" height="793" loading="lazy" alt="Research summary of seven user interviews and seven empathy maps, with persona cards for family host Amandeep Kaur, corporate event organiser Daniel Fernandes, and wedding planner Simran Gill" />
+          </a>
+        </div>
+      </section>
+
+      <section class="rose-section rose-tint" id="secondary-research" aria-labelledby="secondary-research-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="secondary-research-title">Secondary Research</h2>
+            <p>A review of venue and event tools highlighted four design priorities for Red Rose, from comparing rooms to tracking deposits.</p>
+          </div>
+          <h3 class="rose-insights-title">Key Insights from Secondary Research</h3>
+          <ul class="rose-grid rose-insights">
+            <li class="rose-card">
+              <h4>Compare spaces before enquiring</h4>
+              <p>Cvent pairs floor plans with room capacities. For Red Rose, show capacity and setup options together so hosts can judge whether a hall fits their event.</p>
+              <!--<a href="https://www.cvent.com/en/supplier-venue/event-diagramming-software">Cvent Event Diagramming</a>-->
+            </li>
+            <li class="rose-card">
+              <h4>Make booking status visible</h4>
+              <p>Event Temple tracks leads, holds, and bookings in a shared calendar. Red Rose staff need to tell a pending enquiry from a confirmed event at a glance.</p>
+              <!--<a href="https://www.eventtemple.com/venue-crm">Event Temple Venue CRM</a>-->
+            </li>
+            <li class="rose-card">
+              <h4>Clarify what a package includes</h4>
+              <p>Tripleseat separates packages, individual items, and options. For Red Rose, show what’s included and which extras cost more before a host requests a quote.</p>
+              <!--<a href="https://support.tripleseat.com/hc/en-us/articles/34368534810775-Menus-Overview">Tripleseat menu documentation</a>-->
+            </li>
+            <li class="rose-card">
+              <h4>Separate deposits from balances</h4>
+              <p>Square lets teams request deposits and schedule later payments. For Red Rose, keep the deposit due date and outstanding balance visible alongside each booking.</p>
+              <!--<a href="https://squareup.com/help/gb/en/article/6581-request-deposits-with-square-invoices">Square invoice deposits</a>-->
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="rose-section" id="workflow" aria-labelledby="workflow-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="workflow-title">How the dashboard supports the venue team</h2>
+          </div>
+          <dl class="rose-workflow">
+            <div>
+              <dt>Follow up on enquiries</dt>
+              <dd>Enquiries and the Contracts Directory sit near each other in the sidebar, giving sales staff clear entry points for early conversations and active bookings.</dd>
+            </div>
+            <div>
+              <dt>Prepare for scheduled events</dt>
+              <dd>The calendar helps staff see what’s coming up. Customers, Coordinators, and Menu Packages are available from the same navigation.</dd>
+            </div>
+            <div>
+              <dt>Review performance</dt>
+              <dd>Sales summaries and accounts receivable have their own sections, so managers can review booking activity and outstanding balances in the same workspace.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="rose-section rose-outcome" id="outcome" aria-labelledby="outcome-title">
+        <div class="container">
+          <div class="rose-copy">
+            <p class="case-type">Design outcome</p>
+            <h2 id="outcome-title">The dashboard in action</h2>
+            <p>At the top, KPI cards show total contracts, active contracts, quotations, and upcoming events. Staff can choose a date range for a closer look, then scroll down to review sales by team member, sales totals by period, and accounts receivable.</p>
+          </div>
+          <div class="project-mockup rose-demo">
+            <video autoplay muted controls playsinline width="1280" height="644" aria-label="Red Rose Convention Centre event management dashboard walkthrough" style="filter: none;">
+              <source src="../images/red-rose.mp4" type="video/mp4" />
+              <a href="../images/red-rose.mp4">Open the Red Rose dashboard video</a>
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <div class="rose-diagrams">
+        <section class="rose-section" id="user-flow" aria-labelledby="user-flow-title">
+          <div class="container">
+            <div class="rose-copy">
+              <h2 id="user-flow-title">User Flow</h2>
+              <p>From browsing venues and checking availability to submitting a booking or enquiry.</p>
+            </div>
+            <a class="rose-diagram-link" href="../images/user-flow.png" aria-label="Open the full-size Red Rose user flow">
+              <img src="../images/user-flow.png" width="2172" height="724" loading="lazy" alt="Venue booking flow showing venue discovery, availability checks, alternate dates, booking and enquiry paths, and confirmation" />
+            </a>
+          </div>
+        </section>
+
+        <section class="rose-section" id="information-architecture" aria-labelledby="architecture-title">
+          <div class="container">
+            <div class="rose-copy">
+              <h2 id="architecture-title">Information Architecture</h2>
+              <p>The site structure groups events, venues, and services and shows where visitors can submit a booking or enquiry.</p>
+            </div>
+            <a class="rose-diagram-link" href="../images/information-arc.png" aria-label="Open the full-size Red Rose information architecture">
+              <img src="../images/information-arc.png" width="1774" height="734" loading="lazy" alt="Red Rose sitemap covering Home, About, Events, Venues, Services, Gallery, and Contact, followed by a six-step booking and enquiry flow" />
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <section class="rose-section rose-wireframes" id="low-fidelity-wireframes" aria-labelledby="wireframes-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="wireframes-title">Low Fidelity Wireframes</h2>
+            <p>from sketching to wireframing</p>
+          </div>
+          <a class="rose-diagram-link" href="../images/red-rose-low-fideity.png" aria-label="Open the full-size Red Rose wireframes">
+            <img src="../images/red-rose-low-fideity.png" width="1536" height="1024" loading="lazy" alt="Grayscale Red Rose dashboard wireframes for enquiries, contracts, signatures, deposits, menu packages, event scheduling, billing, payments, and reports" />
+          </a>
+        </div>
+      </section>
+
+      <section class="rose-section rose-design-system" id="design-system" aria-labelledby="design-system-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="design-system-title">Design System</h2>
+            <p>A shared set of colours, type styles, and components for Red Rose’s booking forms and event management dashboard.</p>
+          </div>
+
+          <div class="rose-system-notes">
+            <section class="rose-system-note">
+              <h3>Icons and Typography</h3>
+              <p>Outline icons accompany familiar controls such as location, language, and password visibility. Larger headings mark each screen’s purpose, while smaller field labels and validation messages stay close to the controls they explain.</p>
+            </section>
+            <section class="rose-system-note">
+              <h3>Buttons and Cards</h3>
+              <p>Solid red buttons mark primary actions such as Create Account. Cards use repeatable spacing, corner radii, and icon sizing to keep information easy to scan across the dashboard.</p>
+            </section>
+          </div>
+
+          <div class="rose-system-boards">
+            <a class="rose-diagram-link rose-system-palette" href="../images/red-rose-color.png" aria-label="Open the full-size Red Rose colour system">
+              <img src="../images/red-rose-color.png" width="1445" height="1088" loading="lazy" alt="Red Rose colour system with rose red, rose pink, deep rose, charcoal, and status colours" />
+            </a>
+            <a class="rose-diagram-link" href="../images/red-rose-calender.jpg" aria-label="Open the full-size Red Rose card and icon specifications">
+              <img src="../images/red-rose-calender.jpg" loading="lazy" alt="Card layout specifications showing a 24-pixel icon, an 8-pixel corner radius, and card padding" />
+            </a>
+            <a class="rose-diagram-link rose-system-form" href="../images/red-rose-form.jpg" aria-label="Open the full-size Red Rose account form design">
+              <img src="../images/red-rose-form.jpg" width="1024" height="1536" loading="lazy" alt="Create Account form showing outline icons, field labels, a red primary button, and an inline validation message" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="rose-section rose-tint rose-final-experience" id="final-experience" aria-labelledby="final-experience-title">
+        <div class="container">
+          <div class="rose-copy">
+            <h2 id="final-experience-title">The Final Experience</h2>
+            <p>Every corner of Red Rose, at a glance.</p>
+          </div>
+          <a class="rose-diagram-link" href="../images/red-rose-high-fideity.png" aria-label="Open the full-size Red Rose high-fidelity design board">
+            <img src="../images/red-rose-high-fideity.png" width="1536" height="1024" loading="lazy" alt="High-fidelity Red Rose dashboard screens for enquiries, contracts, signatures, deposits, menus, event scheduling, billing, payments, consultations, reports, and settings" />
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="showcase-footer">
+    <div class="container showcase-footer-inner">
+      <p class="showcase-footer-name">Suganya Arunkumar</p>
+      <p class="showcase-footer-role">Senior Web Designer · UI/UX · Front-End</p>
+      <a class="showcase-footer-email" href="mailto:s.suganya.it@gmail.com">s.suganya.it@gmail.com</a>
+      <p class="showcase-footer-location">Bengaluru, India</p>
+      <nav class="showcase-footer-links" aria-label="Portfolio links">
+        <a href="https://www.behance.net/suganyas" target="_blank" rel="noopener">Behance</a>
+        <a href="../Suganya_Arunkumar_Resume.pdf" download>Résumé</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
